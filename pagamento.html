@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Pagamento</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <h1>Finalizar Pagamento</h1>
+  <nav><a href="index.html">Voltar</a></nav>
+</header>
+
+<section class="pagamento">
+  <h2>Resumo do Pedido</h2>
+
+  <ul id="listaPagamento" class="lista-carrinho"></ul>
+  <p id="totalPagamento"></p>
+
+  <div class="pix-box">
+  <h3>Pagamento via Pix</h3>
+
+  <div class="pix-chave" onclick="copiarPix()">
+   55517365809
+  </div>
+
+  <p>Copie a chave Pix e realize o pagamento</p>
+
+  <button class="btn-confirmar" onclick="confirmarPagamento()">
+    Já paguei
+  </button>
+
+  <div id="sucessoPagamento" class="sucesso" style="display:none">
+    <div class="check">✔</div>
+    <h2>Pagamento confirmado!</h2>
+    <p>Obrigado pela sua compra 💙</p>
+  </div>
+</div>
+
+
+    <p>Clique para copiar a chave Pix</p>
+    <p class="status" id="statusPagamento" style="display:none">
+      Aguardando pagamento...
+    </p>
+  </div>
+</section>
+
+<script src="pagamento.js"></script>
+</body>
+</html>
+<div id="sucesso"></div>
+<div id="sucesso" class="sucesso" style="display:none">
+  <div class="check">✓</div>
+  <h2>Pagamento confirmado!</h2>
+  <p>Seu pedido foi registrado e está aguardando envio.</p>
+</div>

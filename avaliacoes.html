@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Avaliações</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+<h1>Avaliações</h1>
+<nav><a href="index.html">Voltar</a></nav>
+</header>
+
+<section class="avaliacoes-wrapper">
+<div class="avaliacao-card">
+<img src="image/avaliacao1.jpg" onclick="abrirImagem(this.src)">
+<strong>ENZO</strong>
+<p>★★★★★</p>
+</div>
+</section>
+
+<section class="avaliacoes-wrapper">
+<div class="avaliacao-card">
+<img src="image/avaliacao4.jpg" onclick="abrirImagem(this.src)">
+<strong>KELVEN</strong>
+<p>★★★★★</p>
+</div>
+</section>
+
+<section class="avaliacoes-wrapper">
+<div class="avaliacao-card">
+<img src="image/avaliacao2.jpg" onclick="abrirImagem(this.src)">
+<strong>PYETRO</strong>
+<p>★★★★★</p>
+</div>
+</section>
+
+<section class="avaliacoes-wrapper">
+<div class="avaliacao-card">
+<img src="image/avaliacao3.jpg" onclick="abrirImagem(this.src)">
+<strong>MATHEUS</strong>
+<p>★★★★★</p>
+</div>
+</section>
+
+<section class="avaliacoes-wrapper">
+<div class="avaliacao-card">
+<img src="image/avaliacao5.jpg" onclick="abrirImagem(this.src)">
+<strong>SAMUEL</strong>
+<p>★★★★★</p>
+</div>
+</section>
+
+<div id="modalImagem" class="modal" onclick="this.style.display='none'">
+<img id="imgModal" style="max-width:90%">
+</div>
+
+<script src="avaliacoes.js"></script>
+</body>
+</html>
+<div id="modalImagem" class="modal">
+  <span class="fechar" onclick="fecharImagem()">✕</span>
+  <img id="imgModal">
+</div>

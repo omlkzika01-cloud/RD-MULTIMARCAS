@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>RD MULTIMARCAS</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header class="navbar home">
+  <div class="brand">
+    <img src="./image/WhatsApp Image 2026-01-27 at 15.30.27.jpeg" class="logo destaque">
+    <h1>RD MULTIMARCAS</h1>
+  </div>
+
+  <nav>
+    <a href="avaliacoes.html">Avaliações</a>
+    <a href="minhas-compras.html">Minhas Compras</a>
+    <a href="carrinho.html">
+      <i class="fa-solid fa-cart-shopping"></i>
+      <span id="cartCount">0</span>
+    </a>
+  </nav>
+</header>
+
+<!-- FILTROS -->
+<div class="filtros">
+  <button onclick="filtrar('camisa')">Camisas</button>
+  <button onclick="filtrar('bone')">Bonés</button>
+  <button onclick="filtrar('todos')">Todos</button>
+</div>
+
+<section class="produtos-wrapper">
+  <div class="produtos">
+
+    <!-- ================= CAMISAS ================= -->
+
+    <div class="card camisa" onclick="abrirModalProduto('Camiseta Puma BMW Motorsport',49.90,'./image/B,W.jpeg')">
+      <span class="badge-promo">-50%</span>
+      <img src="./image/B,W.jpeg">
+      <h3>Camiseta Puma BMW Motorsport</h3>
+      <div class="precos">
+        <span class="preco-antigo">R$ 69,90</span>
+        <span class="preco">R$ 49,90</span>
+      </div>
+    </div>
+
+    <div class="card camisa" onclick="abrirModalProduto('Camiseta Dri Fit Azul',59.90,'./image/DRI FIT A.jpeg')">
+      <img src="./image/DRI FIT A.jpeg">
+      <h3>Camiseta Dri Fit Azul</h3>
+      <div class="precos">
+        <span class="preco-antigo">R$ 89,90</span>
+        <span class="preco">R$ 59,90</span>
+      </div>
+    </div>
+
+    <div class="card camisa" onclick="abrirModalProduto('Camiseta Dri Fit Preta',69.90,'./image/DRI FIT P.jpeg')">
+      <img src="./image/DRI FIT P.jpeg">
+      <h3>Camiseta Dri Fit Preta</h3>
+      <div class="precos">
+        <span class="preco-antigo">R$ 89,90</span>
+        <span class="preco">R$ 69,90</span>
+      </div>
+    </div>
+
+    <div class="card camisa" onclick="abrirModalProduto('Camiseta Puma Logo',49.90,'./image/PUMA B.jpeg')">
+      <img src="./image/PUMA B.jpeg">
+      <h3>Camiseta Puma Logo</h3>
+      <div class="precos">
+        <span class="preco-antigo">R$ 69,90</span>
+        <span class="preco">R$ 49,90</span>
+      </div>
+    </div>
+
+    <div class="card camisa" onclick="abrirModalProduto('Camiseta Puma Branca',49.90,'./image/PUMA P.jpeg')">
+      <img src="./image/PUMA P.jpeg">
+      <h3>Camiseta Puma Branca</h3>
+      <div class="precos">
+        <span class="preco-antigo">R$ 69,90</span>
+        <span class="preco">R$ 49,90</span>
+      </div>
+    </div>
+
+    <div class="card camisa" onclick="abrirModalProduto('Camiseta Puma BMW Motorsport',49.90,'./image/B,W.jpeg')">
+      <span class="badge-promo">-50%</span>
+      <img src="./image/bm preta.jpeg">
+      <h3>Camiseta Puma BMW Motorsport</h3>
+      <div class="precos">
+        <span class="preco-antigo">R$ 69,90</span>
+        <span class="preco">R$ 49,90</span>
+      </div>
+    </div>
+
+    <div class="card camisa" onclick="abrirModalProduto('Camiseta Puma BMW Motorsport',49.90,'./image/B,W.jpeg')">
+      <span class="badge-promo">-50%</span>
+      <img src="./image/bmw white.jpeg">
+      <h3>Camiseta Puma BMW Motorsport</h3>
+      <div class="precos">
+        <span class="preco-antigo">R$ 69,90</span>
+        <span class="preco">R$ 49,90</span>
+      </div>
+    </div>
+
+    <div class="card camisa" onclick="abrirModalProduto('Camiseta Puma BMW Motorsport',49.90,'./image/B,W.jpeg')">
+      <span class="badge-promo">-50%</span>
+      <img src="./image/bomber.jpeg">
+      <h3>Camiseta Nike Bomber</h3>
+      <div class="precos">
+        <span class="preco-antigo">R$ 69,90</span>
+        <span class="preco">R$ 49,90</span>
+      </div>
+    </div>
+
+    <div class="card camisa" onclick="abrirModalProduto('Camiseta Puma BMW Motorsport',49.90,'./image/B,W.jpeg')">
+      <span class="badge-promo">-50%</span>
+      <img src="./image/lv.jpeg">
+      <h3>Camiseta Louis Vuitton Future</h3>
+      <div class="precos">
+        <span class="preco-antigo">R$ 69,90</span>
+        <span class="preco">R$ 49,90</span>
+      </div>
+    </div>
+
+    <div class="card camisa" onclick="abrirModalProduto('Camiseta Puma BMW Motorsport',49.90,'./image/B,W.jpeg')">
+      <span class="badge-promo">-50%</span>
+      <img src="./image/lala.jpeg">
+      <h3>Camiseta Lacoste Big Logo</h3>
+      <div class="precos">
+        <span class="preco-antigo">R$ 69,90</span>
+        <span class="preco">R$ 49,90</span>
+      </div>
+    </div>
+
+    <div class="card camisa" onclick="abrirModalProduto('Camiseta TN',49.90,'./image/TN.jpeg')">
+      <img src="./image/TN.jpeg">
+      <h3>Camiseta TN</h3>
+      <div class="precos">
+        <span class="preco-antigo">R$ 79,90</span>
+        <span class="preco">R$ 49,90</span>
+      </div>
+    </div>
+
+    <div class="card camisa" onclick="abrirModalProduto('Camiseta Drifit Academy Vermelha',59.90,'./image/driftred.jpeg')">
+      <img src="./image/driftred.jpeg">
+      <h3>Camiseta Drifit Academy Vermelha</h3>
+      <div class="precos">
+        <span class="preco-antigo">R$ 89,90</span>
+        <span class="preco">R$ 59,90</span>
+      </div>
+    </div>
+
+    <div class="card camisa" onclick="abrirModalProduto('Camiseta World Tour',69.90,'./image/WORLD.jpeg')">
+      <img src="./image/WORLD.jpeg">
+      <h3>Camiseta World Tour</h3>
+      <div class="precos">
+        <span class="preco-antigo">R$ 99,90</span>
+        <span class="preco">R$ 69,90</span>
+      </div>
+    </div>
+
+    <div class="card camisa" onclick="abrirModalProduto('Camiseta Zara Listrada Preta',59.90,'./image/zarablack.jpeg')">
+      <img src="./image/zarablack.jpeg">
+      <h3>Camiseta Zara Listrada Preta</h3>
+      <div class="precos">
+        <span class="preco-antigo">R$ 79,90</span>
+        <span class="preco">R$ 59,90</span>
+      </div>
+    </div>
+
+    <div class="card camisa" onclick="abrirModalProduto('Camiseta Zara Listrada',59.90,'./image/ZARAA.jpeg')">
+      <img src="./image/ZARAA.jpeg">
+      <h3>Camiseta Zara Listrada</h3>
+      <div class="precos">
+        <span class="preco-antigo">R$ 79,90</span>
+        <span class="preco">R$ 59,90</span>
+      </div>
+    </div>
+
+    <div class="card camisa" onclick="abrirModalProduto('Camiseta Zara Listrada',59.90,'./image/ZARAA.jpeg')">
+      <img src="./image/armani.jpeg">
+      <h3>Camiseta Armani EA7 Italy</h3>
+      <div class="precos">
+        <span class="preco-antigo">R$ 69,90</span>
+        <span class="preco">R$ 49,90</span>
+      </div>
+    </div>
+
+<!-- ================= BONÉS ================= -->
+
+<div class="card bone" onclick="abrirModalProduto('Boné Premium Preto',39.90,'./image/bone1.jpeg')">
+  <span class="badge-promo">-40%</span>
+  <img src="./image/bone1.jpeg">
+  <h3>Boné Bmw Motorsport Preto</h3>
+  <div class="precos">
+    <span class="preco-antigo">R$ 110,00</span>
+    <span class="preco">R$ 79,90</span>
+  </div>
+</div>
+
+<div class="card bone" onclick="abrirModalProduto('Boné Aba Curva Cinza',39.90,'./image/bone2.jpeg')">
+  <span class="badge-promo">-40%</span>
+  <img src="./image/bone2.jpeg">
+  <h3>Boné Rafael Nadal Preto</h3>
+  <div class="precos">
+    <span class="preco-antigo">R$ 129,90</span>
+    <span class="preco">R$ 69,90</span>
+  </div>
+</div>
+
+<div class="card bone" onclick="abrirModalProduto('Boné Snapback Preto',44.90,'./image/bone3.jpeg')">
+  <span class="badge-promo">-35%</span>
+  <img src="./image/bone3.jpeg">
+  <h3>Boné Mercedes Benz</h3>
+  <div class="precos">
+    <span class="preco-antigo">R$ 119,90</span>
+    <span class="preco">R$ 74,90</span>
+  </div>
+</div>
+
+<div class="card bone" onclick="abrirModalProduto('Boné Snapback Azul',44.90,'./image/bone4.jpeg')">
+  <span class="badge-promo">-35%</span>
+  <img src="./image/bone4.jpeg">
+  <h3>Boné Lacoste Duas Faixa</h3>
+  <div class="precos">
+    <span class="preco-antigo">R$ 119,90</span>
+    <span class="preco">R$ 74,90</span>
+  </div>
+</div>
+
+<div class="card bone" onclick="abrirModalProduto('Boné Snapback Branco',44.90,'./image/bone5.jpeg')">
+  <span class="badge-promo">-35%</span>
+  <img src="./image/bone5.jpeg">
+  <h3>Boné Rafael Nadal Branco</h3>
+  <div class="precos">
+    <span class="preco-antigo">R$ 119,90</span>
+    <span class="preco">R$ 69,90</span>
+  </div>
+</div>
+
+
+  </div>
+</section>
+
+<div id="modalProduto" class="modal">
+  <div class="modal-content">
+    <h3 id="modalNomeProduto"></h3>
+    <p id="modalPrecoProduto"></p>
+
+    <div class="tamanhos">
+      <button onclick="addCarrinho('P')">P</button>
+      <button onclick="addCarrinho('M')">M</button>
+      <button onclick="addCarrinho('G')">G</button>
+    </div>
+
+    <!-- Bonés -->
+  <div class="tamanho-unico">
+    <button onclick="addCarrinho('Único')">Tamanho Único</button>
+  </div>
+
+    <button class="sec" onclick="fecharModalProduto()">Cancelar</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+<script>
+function filtrar(tipo) {
+  document.querySelectorAll('.card').forEach(card => {
+    if (tipo === 'todos') {
+      card.style.display = 'block';
+    } else {
+      card.style.display = card.classList.contains(tipo) ? 'block' : 'none';
+    }
+  });
+}
+</script>
+
+</body>
+</html>
